@@ -1,0 +1,6 @@
+customer_id,first_active_date,province,age_band,income_band,acquisition_channel
+C001,2024-01-15,ON,25-34,50-75k,Online
+C002,2024-02-10,BC,18-24,25-50k,Branch
+C003,2024-03-12,QC,35-44,75-100k,Partner
+C004,2024-03-20,AB,25-34,50-75k,Online
+C005,2024-04-01,ON,45-54,100k+,Branch

@@ -1,0 +1,21 @@
+name: 'c1_card_analytics'
+version: '1.0'
+config-version: 2
+
+profile: 'c1_card_analytics'
+
+model-paths: ['models']
+seed-paths: ['seeds']
+analysis-paths: ['analysis']
+test-paths: ['tests']
+macro-paths: ['macros']
+snapshot-paths: ['snapshots']
+clean-targets: ['target']
+
+models:
+  +materialized: table
+  c1_card_analytics:
+    staging:
+      +schema: staging
+    marts:
+      +schema: marts

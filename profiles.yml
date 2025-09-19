@@ -1,0 +1,7 @@
+c1_card_analytics:
+  outputs:
+    dev:
+      type: duckdb
+      path: c1.duckdb # creates a local DuckDB file in the project folder
+      threads: 4
+  target: dev

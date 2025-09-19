@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: dim_customer
+    description: "Conformed customer attributes."
+  - name: dim_account
+    description: "Account + customer attributes."
+  - name: fct_approval_metrics
+    description: "Daily approvals and approval rate."
+  - name: fct_activation_and_spend
+    description: "Activation proxy (first txn) and total spend per account."
+  - name: fct_delinquency_and_revolve
+    description: "Simple month-level revolve and 30+ DPD proxy."
+  - name: fct_mcc_mix
+    description: "MCC category spend by month."

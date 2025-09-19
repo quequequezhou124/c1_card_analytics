@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "c1"."main"."payments";
+    -- dbt seed --
+    
+          COPY "c1"."main"."payments" FROM '/Users/que/Desktop/c1_card_analytics/seeds/payments.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

@@ -1,0 +1,6 @@
+account_id,customer_id,product,apr,credit_limit,opened_date,status
+A100,C001,Cashback,19.99,5000,2024-01-20,Open
+A101,C002,Student,14.99,2000,2024-02-12,Open
+A102,C003,Platinum,21.99,8000,2024-03-15,Open
+A103,C004,Cashback,19.99,4000,2024-03-25,Open
+A104,C005,Platinum,21.99,12000,2024-04-05,Open

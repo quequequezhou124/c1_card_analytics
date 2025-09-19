@@ -1,0 +1,1 @@
+select * from "c1"."main_staging"."stg_customers"
